@@ -1,15 +1,17 @@
-Images → PDF
+# Images → PDF
 
 Un outil gratuit qui assemble plusieurs images (photos, scans, captures d'écran) en un seul fichier PDF, en respectant si besoin une taille maximale (par exemple 5 Mo pour un envoi par e-mail ou un dépôt en ligne).
 
 Il n'y a pas de logiciel à télécharger ici : seulement une recette à coller dans un assistant d'IA, qui fabrique l'outil pour vous.
 
-Ce que fait l'outil
-Vous déposez vos images et les mettez dans l'ordre des pages.
-Vous choisissez le nom du PDF.
-Vous fixez une taille maximale en Mo : l'outil trouve seul le meilleur réglage de qualité qui tient dans cette limite. Vous pouvez aussi régler la qualité et la taille des images vous-même.
-Vous téléchargez le PDF.
-Confidentialité
+## Ce que fait l'outil
+
+- Vous déposez vos images et les mettez dans l'ordre des pages.
+- Vous choisissez le nom du PDF.
+- Vous fixez une taille maximale en Mo : l'outil trouve seul le meilleur réglage de qualité qui tient dans cette limite. Vous pouvez aussi régler la qualité et la taille des images vous-même.
+- Vous téléchargez le PDF.
+
+## Confidentialité
 
 Vos images ne quittent jamais votre ordinateur. Tout le travail se fait dans votre navigateur.
 
@@ -17,15 +19,18 @@ Au tout premier lancement, l'outil télécharge une seule fois son moteur de cal
 
 L'IA sert uniquement à fabriquer l'outil. Elle ne voit jamais vos documents.
 
-Comment l'obtenir
-Ouvrez Claude, ChatGPT ou un autre assistant dans une nouvelle conversation.
-Copiez le prompt ci-dessous (bouton de copie en haut à droite du bloc), collez-le et envoyez-le.
-Enregistrez sur votre ordinateur le fichier images_vers_pdf.html que l'assistant vous rend, puis ouvrez-le d'un double-clic. Ne l'utilisez pas dans la fenêtre d'aperçu de l'assistant : l'outil n'y fonctionne pas. Pour ce premier lancement, soyez connecté à Internet.
-Faites un essai avec trois ou quatre images sans importance : une photo prise au téléphone, une capture d'écran, une image avec un fond transparent.
-Si quelque chose ne va pas, décrivez le problème en français dans la même conversation (« la photo est couchée », « le bouton ne fait rien »). L'assistant corrigera.
-Par prudence, vous pouvez demander à un assistant, dans une nouvelle conversation, de vérifier que le fichier n'envoie aucune donnée vers l'extérieur.
-Le prompt
-text
+## Comment l'obtenir
+
+1. Ouvrez Claude, ChatGPT ou un autre assistant dans une nouvelle conversation.
+2. Copiez le prompt ci-dessous (bouton de copie en haut à droite du bloc), collez-le et envoyez-le.
+3. Enregistrez sur votre ordinateur le fichier `images_vers_pdf.html` que l'assistant vous rend, puis ouvrez-le d'un double-clic. Ne l'utilisez pas dans la fenêtre d'aperçu de l'assistant : l'outil n'y fonctionne pas. Pour ce premier lancement, soyez connecté à Internet.
+4. Faites un essai avec trois ou quatre images sans importance : une photo prise au téléphone, une capture d'écran, une image avec un fond transparent.
+5. Si quelque chose ne va pas, décrivez le problème en français dans la même conversation (« la photo est couchée », « le bouton ne fait rien »). L'assistant corrigera.
+6. Par prudence, vous pouvez demander à un assistant, dans une nouvelle conversation, de vérifier que le fichier n'envoie aucune donnée vers l'extérieur.
+
+## Le prompt
+
+```text
 Tu vas me fabriquer un petit outil de bureau. Je suis avocat, je ne code pas : tu écris tout le code, et tu ne me demandes aucun choix technique. Les règles ci-dessous ont été testées : applique-les telles quelles, sans rien ajouter, retirer ni « améliorer ». Si une règle te semble impossible à respecter, dis-le-moi au lieu de la contourner.
 
 === 1. CE QUE JE VEUX ===
@@ -198,8 +203,11 @@ Méthode de la taille cible
 - Le fichier images_vers_pdf.html complet, en un seul bloc, prêt à être ouvert d'un double-clic. Vérifie qu'il se termine bien par </html>.
 - Si tu peux exécuter du code, teste d'abord la partie Python avec une photo, une photo pivotée par son orientation enregistrée, une image PNG transparente et une taille cible.
 - Ajoute ensuite, en quelques lignes simples et sans jargon, ce que tu as vérifié et ce que tu n'as pas pu vérifier. Ne m'explique pas le code et ne justifie pas tes choix techniques.
-Précautions
-Faites vos premiers essais avec des images sans importance.
-Vérifiez le PDF obtenu avant de l'envoyer : ordre des pages, lisibilité, taille.
-Une taille cible très basse rend les images floues : l'outil vous prévient s'il n'a pas pu l'atteindre.
-L'outil est fourni tel quel, sans garantie.
+```
+
+## Précautions
+
+- Faites vos premiers essais avec des images sans importance.
+- Vérifiez le PDF obtenu avant de l'envoyer : ordre des pages, lisibilité, taille.
+- Une taille cible très basse rend les images floues : l'outil vous prévient s'il n'a pas pu l'atteindre.
+- L'outil est fourni tel quel, sans garantie.
